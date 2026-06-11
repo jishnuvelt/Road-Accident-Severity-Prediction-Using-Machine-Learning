@@ -1,0 +1,31 @@
+weather,road_type,lighting,traffic_density,speed_limit,num_vehicles,num_casualties,driver_age,alcohol_involved,accident_severity
+Clear,Urban,Daylight,Medium,40,2,1,34,No,Slight
+Rain,Urban,Night,High,50,3,2,22,No,Serious
+Fog,Rural,Night,Low,80,1,3,45,Yes,Fatal
+Clear,Highway,Daylight,High,100,4,2,31,No,Serious
+Rain,Rural,Night,Medium,70,2,1,28,Yes,Serious
+Clear,Urban,Street lights,Low,30,1,0,52,No,Slight
+Snow,Rural,Night,Low,60,2,2,39,No,Serious
+Clear,Highway,Night,Medium,110,2,4,24,Yes,Fatal
+Rain,Urban,Daylight,High,40,3,1,41,No,Slight
+Fog,Highway,Night,High,90,5,5,36,Yes,Fatal
+Clear,Rural,Daylight,Low,60,1,1,57,No,Slight
+Rain,Highway,Street lights,Medium,100,2,2,29,No,Serious
+Clear,Urban,Night,Medium,50,2,1,20,Yes,Serious
+Snow,Highway,Night,High,80,3,3,47,No,Serious
+Fog,Rural,Daylight,Low,70,1,2,63,No,Serious
+Clear,Urban,Daylight,Low,30,1,0,38,No,Slight
+Rain,Rural,Night,High,80,2,3,26,Yes,Fatal
+Clear,Highway,Daylight,Medium,100,3,1,44,No,Slight
+Snow,Urban,Night,Medium,40,2,2,33,No,Serious
+Fog,Highway,Night,High,110,4,6,21,Yes,Fatal
+Clear,Rural,Street lights,Low,50,1,1,55,No,Slight
+Rain,Urban,Night,High,60,3,2,30,No,Serious
+Clear,Highway,Night,Medium,90,2,2,40,No,Serious
+Fog,Urban,Night,Medium,40,2,1,25,Yes,Serious
+Rain,Highway,Daylight,High,100,4,3,49,No,Serious
+Clear,Rural,Night,Low,70,1,2,19,Yes,Fatal
+Snow,Rural,Night,Medium,60,2,3,61,No,Serious
+Clear,Urban,Daylight,Medium,50,2,0,46,No,Slight
+Rain,Highway,Night,High,110,5,4,27,Yes,Fatal
+Fog,Rural,Night,Low,80,1,4,35,Yes,Fatal
